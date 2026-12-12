@@ -1,2 +1,2 @@
 # super-legacy-wiki
-An "empty" repository for maintaining `super` legacy wiki documentation.
+An "empty" repository for maintaining the `super` legacy wiki.
